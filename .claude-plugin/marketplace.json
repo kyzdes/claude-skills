@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "kyzdes' personal Claude Code skill marketplace.",
-    "version": "1.41.0"
+    "version": "1.42.0"
   },
   "plugins": [
     {
@@ -223,6 +223,15 @@
         "source": "url",
         "url": "https://github.com/kyzdes/unidraw-skill.git",
         "sha": "42bff7c2a5addadc6957453fc3119fd80d363405"
+      }
+    },
+    {
+      "name": "pitchcraft-lite",
+      "description": "Из сырой идеи — сюжет, из сюжета — готовый текст: пост для Threads, Telegram или LinkedIn, текст деки, сценарий ролика, выступление, одностраничник. Тон одной цифрой от мема до официального. 4–5 разных заходов, докрутка по обратной связи, каркас, текст, линтер против ИИ-штампов и длины формата, критик со свежим взглядом. Факты только пользователя.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kyzdes/pitchcraft-lite.git",
+        "sha": "324f0c69a8680b298698fcbb9cc8fcbd4d5e9e48"
       }
     }
   ]

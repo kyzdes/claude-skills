@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.42.0] — 2026-12-03
+
+- Add `pitchcraft-lite` (private source `kyzdes/pitchcraft-lite`, pinned `324f0c6`, 0.1.1): from a rough
+  idea to angles, beats and a finished text (Threads, Telegram, LinkedIn, deck text, video script, talk,
+  one-pager), tone 1 meme ... 5 official; a standard-library linter for stock phrases, tone and format
+  length; a fresh-eyes critic (a Claude Code agent, a subagent elsewhere). Ships a Codex manifest.
+- README: the plugin count now matches the catalog (25).
+- Preserve the existing 24 entries and installed plugin states.
+
 ## [1.41.0] — 2026-11-27
 
 - Add `unidraw` (private source `kyzdes/unidraw-skill`, pinned `42bff7c`, 0.1.0): boards in UniDraw through
