@@ -10,7 +10,8 @@
     "kyzdes/resilient-fetch-skill",
     "kyzdes/loop-clip-skill",
     "kyzdes/unidraw-skill",
-    "kyzdes/pitchcraft-lite"
+    "kyzdes/pitchcraft-lite",
+    "kyzdes/outreach-workbench"
   ],
   "shared_updater_plugins": [
     "keys-keeper",

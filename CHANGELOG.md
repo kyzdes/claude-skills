@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.43.0] — 2026-12-03
+
+- Add `outreach-workbench` (private source `kyzdes/outreach-workbench`, pinned `ef818bd`, 0.3.1): one skill,
+  `outreach`, that takes a product with no clients or CRM to a queue of companies worth selling to — brief,
+  market map from competitors' customers and demand signals, segment choice, source map for companies and
+  decision makers, interviews, a standard-library script (`status`, `check`, `import`, `qualify`, `insights`,
+  `icp-from-clients`, `report`) and hypothesis testing from outcomes. Sends nothing. Ships a Codex manifest.
+- README: the plugin count now matches the catalog (26).
+- Preserve the existing 25 entries and installed plugin states.
+
 ## [1.42.0] — 2026-12-03
 
 - Add `pitchcraft-lite` (private source `kyzdes/pitchcraft-lite`, pinned `324f0c6`, 0.1.1): from a rough
