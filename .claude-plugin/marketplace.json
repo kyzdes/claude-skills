@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "kyzdes' personal Claude Code skill marketplace.",
-    "version": "1.42.0"
+    "version": "1.43.0"
   },
   "plugins": [
     {
@@ -232,6 +232,15 @@
         "source": "url",
         "url": "https://github.com/kyzdes/pitchcraft-lite.git",
         "sha": "324f0c69a8680b298698fcbb9cc8fcbd4d5e9e48"
+      }
+    },
+    {
+      "name": "outreach-workbench",
+      "description": "From a product to a list of companies worth selling to, with or without clients or CRM: product brief, market map from competitors' customers and demand signals, segment choice, where to find companies and decision makers with web search, customer interviews, an evidence-first queue (ready / qualified / review / excluded) and hypothesis testing from outcomes. Never sends messages. (Private repo — installs for the owner.)",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kyzdes/outreach-workbench.git",
+        "sha": "ef818bd5f3931ade08e9623589c4ec8763914f51"
       }
     }
   ]
