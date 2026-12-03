@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "kyzdes' personal Claude Code skill marketplace.",
-    "version": "1.43.0"
+    "version": "1.44.0"
   },
   "plugins": [
     {
@@ -240,7 +240,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/kyzdes/outreach-workbench.git",
-        "sha": "ef818bd5f3931ade08e9623589c4ec8763914f51"
+        "sha": "2f9512c491949a5b05cc37d2e186867ed0f632e4"
       }
     }
   ]

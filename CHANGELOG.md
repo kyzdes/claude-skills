@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.44.0] — 2026-12-03
+
+- Update `outreach-workbench` to 0.4.0 (pinned `2f9512c`): price and time before paid or long steps, a
+  "list → sites" step with domain coverage in `status`, a manual-review bin for low-confidence facts, Russian
+  market defaults, funnel benchmarks, a reactivation route for an existing base and legal notes.
+- Preserve the existing 26 entries and installed plugin states.
+
 ## [1.43.0] — 2026-12-03
 
 - Add `outreach-workbench` (private source `kyzdes/outreach-workbench`, pinned `ef818bd`, 0.3.1): one skill,
