@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.45.0] — 2026-12-05
+
+- Add `ui-copy` (private source `kyzdes/ui-copy-skill`, pinned `0555e1a`, 0.1.0): one skill for interface
+  text — 15 laws (the first is to cut text nobody asked for), bad-to-good patterns by element, a log of the
+  owner's remarks and a standard-library linter with 22 rules and a self-test. Ships a Codex manifest.
+- Preserve the existing 26 entries and installed plugin states.
+
 ## [1.44.0] — 2026-12-03
 
 - Update `outreach-workbench` to 0.4.0 (pinned `2f9512c`): price and time before paid or long steps, a
