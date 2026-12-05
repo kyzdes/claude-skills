@@ -11,7 +11,8 @@
     "kyzdes/loop-clip-skill",
     "kyzdes/unidraw-skill",
     "kyzdes/pitchcraft-lite",
-    "kyzdes/outreach-workbench"
+    "kyzdes/outreach-workbench",
+    "kyzdes/ui-copy-skill"
   ],
   "shared_updater_plugins": [
     "keys-keeper",

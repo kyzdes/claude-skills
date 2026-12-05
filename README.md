@@ -1,6 +1,6 @@
 # kyzdes / claude-skills
 
-A personal marketplace of 26 plugins for Claude Code. Codex can also read this
+A personal marketplace of 27 plugins for Claude Code. Codex can also read this
 catalog; compatibility depends on each plugin's packaged skills and integrations.
 The canonical catalog is `.claude-plugin/marketplace.json`.
 
@@ -14,7 +14,7 @@ Claude Code:
 ```
 
 Replace `clarity` with a plugin name from the table. `model-to-bot`, `aso`,
-`agent-access`, `op-agent`, `router-inventory`, `resilient-fetch`, `unidraw` and `outreach-workbench` require access to their private repositories; adding the public catalog does not
+`agent-access`, `op-agent`, `router-inventory`, `resilient-fetch`, `unidraw`, `outreach-workbench` and `ui-copy` require access to their private repositories; adding the public catalog does not
 grant that access.
 
 Codex CLI:
@@ -26,7 +26,7 @@ codex plugin add clarity@claude-skills
 ```
 
 `agentix`, `agentix-notes`, `mobbin-pool`, `clarity`, `aso`, `research-engine`, `agent-access`, `deck-copy`,
-`deck-studio`, `op-agent-vault-windows`, `op-agent`, `router-inventory`, `resilient-fetch`, `unidraw`, `pitchcraft-lite` and `outreach-workbench` ship a `.codex-plugin/plugin.json`. `keys-keeper` and
+`deck-studio`, `op-agent-vault-windows`, `op-agent`, `router-inventory`, `resilient-fetch`, `unidraw`, `pitchcraft-lite`, `outreach-workbench` and `ui-copy` ship a `.codex-plugin/plugin.json`. `keys-keeper` and
 `opencode-provider-auditor` have separate Codex marketplaces. The other plugins
 are listed, but Codex support is not confirmed.
 This does not certify every plugin's MCP server or hook on both hosts.
@@ -62,6 +62,7 @@ Open a new Codex task after changing installed plugins so it picks up the new sk
 | **unidraw** | Draw and edit UniDraw boards through its MCP: process maps, architecture and data-flow schemes, BPMN. A Python builder lays out and checks the board, pushes it in batches and resumes after a failure. Works in Codex too. Private repository; access required. | [source](https://github.com/kyzdes/unidraw-skill) |
 | **pitchcraft-lite** | Turn a rough idea into a story and a finished text: a post for Threads, Telegram or LinkedIn, deck text, a video script, a talk or a one-pager, in a tone from a meme to an official paper. Four or five different angles, rounds of feedback, beats, a linter for stock phrases and format length, a fresh-eyes critic. Works in Codex too. Private repository; access required. | [source](https://github.com/kyzdes/pitchcraft-lite) |
 | **outreach-workbench** | From a product to a list of companies worth selling to, with or without clients or CRM: product brief, market map, segment choice, where to find companies and decision makers, interviews, a queue where every decision has a source, and hypothesis testing from outcomes. A `status` command names the next step. Never sends messages. Works in Codex too. Private repository; access required. | [source](https://github.com/kyzdes/outreach-workbench) |
+| **ui-copy** | Write and check interface text in Russian or English: buttons, titles, errors, empty states, hints, onboarding. Cuts text nobody asked for first, then writes the rest from bad-to-good patterns; a linter flags exclamation marks, emoji, ad words, officialese and filler. Triggers on any UI work. Works in Codex too. Private repository; access required. | [source](https://github.com/kyzdes/ui-copy-skill) |
 
 Agent Access is available as `agent-access@claude-skills`. Its Marketplace package
 uses an existing runtime under `AGENT_ACCESS_HOME` or `~/.local/share/agent-access`;

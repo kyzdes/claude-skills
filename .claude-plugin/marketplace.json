@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "kyzdes' personal Claude Code skill marketplace.",
-    "version": "1.44.0"
+    "version": "1.45.0"
   },
   "plugins": [
     {
@@ -241,6 +241,15 @@
         "source": "url",
         "url": "https://github.com/kyzdes/outreach-workbench.git",
         "sha": "2f9512c491949a5b05cc37d2e186867ed0f632e4"
+      }
+    },
+    {
+      "name": "ui-copy",
+      "description": "Тексты интерфейса на русском и английском: кнопки, заголовки, ошибки, пустые экраны, подсказки, онбординг. Сначала убирает подписи, которых не просили, потом пишет коротко и по-человечески по образцам для каждого элемента. Линтер ловит восклицательные знаки, эмодзи, рекламные слова, канцелярит и заглушки. Включается сам при любой работе над интерфейсом.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kyzdes/ui-copy-skill.git",
+        "sha": "0555e1a28fe93822aee3685086295556bdd39623"
       }
     }
   ]
