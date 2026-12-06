@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.46.0] — 2026-12-06
+
+- Remove `agentix` and `agentix-notes`. The service now distributes one skill itself, with its own version
+  and update check, so these two are no longer published through the catalog. Their source repositories are
+  not touched by this change; installed copies stay where they are until removed by hand.
+- Preserve the remaining 25 entries and installed plugin states.
+
 ## [1.45.0] — 2026-12-05
 
 - Add `ui-copy` (private source `kyzdes/ui-copy-skill`, pinned `0555e1a`, 0.1.0): one skill for interface

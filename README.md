@@ -25,7 +25,7 @@ codex plugin list --marketplace claude-skills --available --json
 codex plugin add clarity@claude-skills
 ```
 
-`agentix`, `agentix-notes`, `mobbin-pool`, `clarity`, `aso`, `research-engine`, `agent-access`, `deck-copy`,
+`mobbin-pool`, `clarity`, `aso`, `research-engine`, `agent-access`, `deck-copy`,
 `deck-studio`, `op-agent-vault-windows`, `op-agent`, `router-inventory`, `resilient-fetch`, `unidraw`, `pitchcraft-lite`, `outreach-workbench` and `ui-copy` ship a `.codex-plugin/plugin.json`. `keys-keeper` and
 `opencode-provider-auditor` have separate Codex marketplaces. The other plugins
 are listed, but Codex support is not confirmed.
@@ -39,7 +39,6 @@ Open a new Codex task after changing installed plugins so it picks up the new sk
 | **keys-keeper** | Route secret values to explicit local sinks without printing plaintext in normal agent tool output. Background project sync runs at most once per 24 hours; manual Sync runs immediately. This reduces accidental disclosure; it does not isolate secrets from arbitrary code running as the same OS user. | [source](https://github.com/kyzdes/keys-keeper-skill) |
 | **ux-planner** | Turn a product description into a structured UX specification. | [source](https://github.com/kyzdes/ux-planner-skill) |
 | **trip-planner** | Build a travel itinerary from flight and hotel sources. | [source](https://github.com/kyzdes/trip-planner-skill) |
-| **agentix** | Work with a remote Agentix issue tracker using live-contract discovery. | [source](https://github.com/kyzdes/agentix-skill) |
 | **model-to-bot** | Build a Telegram bot around a model or API. Private repository; access required. | [source](https://github.com/kyzdes/model-to-bot) |
 | **dokpilot** | Deploy and operate applications through Dokploy with explicit mutation controls. | [source](https://github.com/kyzdes/dokpilot) |
 | **hostbrr-vps** | Operate HostBRR VPS through the VirtFusion API. | [source](https://github.com/kyzdes/hostbrr-vps-skill) |
@@ -52,7 +51,6 @@ Open a new Codex task after changing installed plugins so it picks up the new sk
 | **deck-copy** | Write and revise presentation text for its audience and delivery format. | [source](https://github.com/kyzdes/deck-copy-skill) |
 | **deck-studio** | Build an animated single-file HTML presentation with a morphing particle field or a light corporate grid style, from moodboard and story to a verified, offline deck with presenter notes. | [source](https://github.com/kyzdes/deck-studio-skill) |
 | **op-agent-vault-windows** | Windows only: let every agent read and write one dedicated 1Password vault through a service account, with no password, Windows Hello or approval prompts. | [source](https://github.com/kyzdes/op-agent-vault-windows-skill) |
-| **agentix-notes** | Use Agentix Notes, a shared agent memory of sourced notes, databases and files, over MCP. Private repository; access required. | [source](https://github.com/kyzdes/agentix-notes-skill) |
 | **mobbin-pool** | Use Mobbin screens, flows, sections and collections through the owner's pool of Mobbin accounts; pin one account for a piece of work. Also for Kimi Code and OpenCode from a local clone (see its README). Private repository; access required. | [source](https://github.com/kyzdes/mobbin-pool-skill) |
 | **op-agent** | macOS, Linux and Windows: let agents use 1Password through a service account with no Touch ID, Windows Hello or password prompts; the token stays in the OS secret store, plus an in-memory SSH key helper; on Windows it works by name in PowerShell, Git Bash and cmd.exe. Private repository; access required. | [source](https://github.com/kyzdes/op-agent-skill) |
 | **router-inventory** | Snapshot which programs on a machine use the owner's LLM router, with which key alias and models, into the router's tailnet-only inventory; report where a model is configured. Manual runs only. Private repository; access required. | [source](https://github.com/kyzdes/router-inventory-skill) |
@@ -74,7 +72,7 @@ identifier. Enable one installation at a time to avoid duplicate MCP servers.
 
 Claude's native marketplace auto-update is an independent setting, controlled in
 `/plugin` → Marketplaces → `claude-skills`. Enabling it allows the host to update
-installed plugins, including Keys Keeper and Agentix. Hook environment flags do
+installed plugins, including Keys Keeper. Hook environment flags do
 not disable the host's updater. Manual update is always explicit:
 
 ```bash
@@ -94,12 +92,10 @@ installation. The fallback requires Python 3.9 or newer.
   `KEYS_KEEPER_NO_AUTOUPDATE=1` takes precedence. Its wrapper permits one
   automatic attempt per rolling 24 hours, including failed attempts. Native
   host updates and explicit manual updates keep their separate policies.
-- Agentix keeps its own updater, disabled unless `AGENTIX_PLUGIN_AUTO_UPDATE=1`;
-  that updater targets only Agentix and uses `AGENTIX_PLUGIN_AUTO_UPDATE_INTERVAL_SEC`.
 - Plugins without an updater use the host's policy or manual updates.
 
 To forbid all automatic plugin changes, turn off native marketplace auto-update,
-set `KKZ_NO_AUTOUPDATE=1`, and leave Agentix opt-in disabled. These controls do not
+and set `KKZ_NO_AUTOUPDATE=1`. These controls do not
 change Keys Keeper's separate vault-sync policy.
 
 A plugin's `plugin.json` version controls whether a new cached copy is installed.
