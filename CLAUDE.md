@@ -45,8 +45,8 @@ changes together with behavior tests to every source that uses it.
 
 Native Claude auto-update is a separate user policy. Fallback hooks yield to it;
 per-hook environment flags do not override it. Document both layers. Keys Keeper
-retains explicit opt-in and opt-out for its hook. Agentix retains its independent
-scoped updater. Vault synchronization is not plugin updating.
+retains explicit opt-in and opt-out for its hook. Vault synchronization is not
+plugin updating.
 
 Keep updates bounded, serialize concurrent writes, record a success cooldown
 only after success, and avoid logging credentials or raw CLI output. Test

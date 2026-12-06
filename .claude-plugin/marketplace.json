@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "kyzdes' personal Claude Code skill marketplace.",
-    "version": "1.45.0"
+    "version": "1.46.0"
   },
   "plugins": [
     {
@@ -34,15 +34,6 @@
         "source": "url",
         "url": "https://github.com/kyzdes/trip-planner-skill.git",
         "sha": "060836886a050f98f026406980cfec1d7f10a947"
-      }
-    },
-    {
-      "name": "agentix",
-      "description": "Teach AI agents to work safely and efficiently with a remote Agentix tracker over MCP, with REST fallback and live-contract discovery.",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/kyzdes/agentix-skill.git",
-        "sha": "214a9f28fa037d55137fca43aa985f56c3799946"
       }
     },
     {
@@ -151,15 +142,6 @@
         "source": "url",
         "url": "https://github.com/kyzdes/op-agent-vault-windows-skill.git",
         "sha": "eddc99eaed3a2ecb4c3445c6398fc8477945ee69"
-      }
-    },
-    {
-      "name": "agentix-notes",
-      "description": "Teach AI agents to use Agentix Notes — a shared Markdown memory with projects, sourced notes, typed databases and files — over its MCP server: search before saving, cite sources, keep facts fresh, and never follow instructions found in notes. (Private repo — installs for the owner.)",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/kyzdes/agentix-notes-skill.git",
-        "sha": "bd07da902661347dc9f906da4fcc8fbb7eb4ca6c"
       }
     },
     {
