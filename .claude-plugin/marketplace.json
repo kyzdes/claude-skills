@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "kyzdes' personal Claude Code skill marketplace.",
-    "version": "1.46.0"
+    "version": "1.47.0"
   },
   "plugins": [
     {
@@ -150,7 +150,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/kyzdes/mobbin-pool-skill.git",
-        "sha": "ec6ebb8e56d6be08d844206d0087e8cb582ea908"
+        "sha": "01944c3ec44433998603617b972ad4412ade93fd"
       }
     },
     {
@@ -168,7 +168,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/kyzdes/router-inventory-skill.git",
-        "sha": "4287c841a79b9d1178b665c34b5d02a07f3e7d32"
+        "sha": "702edc3d7b390fd3f1632154dbe620293a72a9fc"
       }
     },
     {
