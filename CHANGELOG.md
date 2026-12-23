@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.47.0] — 2026-12-23
+
+- Move the pins of `mobbin-pool` (`01944c3`, 0.2.2) and `router-inventory` (`702edc3`, 0.1.5): the service
+  address is now api.super-router.com; the old hosts keep working.
+
 ## [1.46.0] — 2026-12-06
 
 - Remove `agentix` and `agentix-notes`. The service now distributes one skill itself, with its own version
