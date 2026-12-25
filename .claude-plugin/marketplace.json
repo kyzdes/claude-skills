@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "kyzdes' personal Claude Code skill marketplace.",
-    "version": "1.49.0"
+    "version": "1.50.0"
   },
   "plugins": [
     {
@@ -214,6 +214,15 @@
         "source": "url",
         "url": "https://github.com/kyzdes/pitchcraft-lite.git",
         "sha": "d57cfb9ad028e994e4f656efaa32f1bb634d455e"
+      }
+    },
+    {
+      "name": "pitchcraft",
+      "description": "Презентация от сырого запроса до файла одним скиллом: 4–5 заходов и каркас вместе с автором, тексты слайдов без машинного языка, раскладка материала по 17 типам слайдов, анимированная HTML-дека одним файлом и в конце редактируемый pptx с родными графиками и роликами. Внутри правила автора из трёхсот его правок, линтер текстов деки и снимки слайдов для проверки. Объединяет pitchcraft-lite, deck-copy и deck-studio для дек. (Приватный репозиторий — ставится владельцу.)",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kyzdes/pitchcraft.git",
+        "sha": "288b653a361a68e766cc68747f20267ed865c2b3"
       }
     },
     {
