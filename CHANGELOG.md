@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.49.0] — 2026-12-25
+
+- Move the pin of `pitchcraft-lite` (`d57cfb9`, 0.2.1): the linter reads text inside code fences, "24/7" no
+  longer splits a Threads post, typed dashes count, fewer false slot blockers; the critic reads the rules of
+  its format; a missing fact never reaches a layout.
+
 ## [1.48.0] — 2026-12-25
 
 - Move the pin of `pitchcraft-lite` (`869c7b3`, 0.2.0): the linter catches more stock phrasing and unfilled
