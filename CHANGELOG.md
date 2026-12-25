@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.48.0] — 2026-12-25
+
+- Move the pin of `pitchcraft-lite` (`869c7b3`, 0.2.0): the linter catches more stock phrasing and unfilled
+  slots, a landing page format, a mode for being called inside a bigger task.
+
 ## [1.47.0] — 2026-12-23
 
 - Move the pins of `mobbin-pool` (`01944c3`, 0.2.2) and `router-inventory` (`702edc3`, 0.1.5): the service
