@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.50.0] — 2026-12-25
+
+- Add `pitchcraft` (private source `kyzdes/pitchcraft`, pinned `288b653`, 2.0.0): one skill for a deck from a
+  rough request to a file — story angles and an outline with the author, slide text, layout across 17 slide
+  types, an HTML deck, then an editable pptx with native charts and embedded video. Carries the owner's rules
+  from about 300 of his edits, a linter for deck text and slide snapshots. Ships a Codex manifest. The same
+  repository held the retired 0.x knowledge base; that plugin was never in this catalog.
+- `deck-studio`, `deck-copy` and `pitchcraft-lite` stay as they are.
+
 ## [1.49.0] — 2026-12-25
 
 - Move the pin of `pitchcraft-lite` (`d57cfb9`, 0.2.1): the linter reads text inside code fences, "24/7" no
