@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "kyzdes' personal Claude Code skill marketplace.",
-    "version": "1.50.0"
+    "version": "1.50.1"
   },
   "plugins": [
     {
@@ -222,7 +222,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/kyzdes/pitchcraft.git",
-        "sha": "288b653a361a68e766cc68747f20267ed865c2b3"
+        "sha": "b26a767b2965e610db84c2c7682801a725871975"
       }
     },
     {

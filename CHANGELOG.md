@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.50.1] — 2026-12-26
+
+- Move the pin of `pitchcraft` (`b26a767`, 2.0.1): the deck linter no longer reads a line set in capitals as
+  abbreviations, flags a kicker and a slogan title in a working deck (`--headings name`), and prints its
+  notes in Russian; a PowerPoint lock file is gone from the package.
+
 ## [1.50.0] — 2026-12-25
 
 - Add `pitchcraft` (private source `kyzdes/pitchcraft`, pinned `288b653`, 2.0.0): one skill for a deck from a
