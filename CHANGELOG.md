@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.51.0] — 2026-12-29
+
+- Move the pin of `resilient-fetch` (`9045b60`, 1.0.2): a refused SOCKS5 login is now classified as
+  `auth_error` instead of `tls_error`; a proxy pool waits for the earliest cooldown instead of sending
+  through a hot proxy; a rotating gateway such as Geonode is not put into cooldown by one bad exit IP.
+
 ## [1.50.1] — 2026-12-26
 
 - Move the pin of `pitchcraft` (`b26a767`, 2.0.1): the deck linter no longer reads a line set in capitals as
