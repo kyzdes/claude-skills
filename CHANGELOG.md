@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.51.1] — 2026-12-31
+
+- Move the pin of `pitchcraft-lite` (`4473d8b`, 0.2.2): the linter catches other word forms of stock phrases
+  (“delving”, “откроет новые горизонты”), reports a sentence wrapped over two lines, flags conversational
+  words at tone 4-5, treats a table row as its own paragraph, no longer reads check marks, arrows or
+  initials as emoji or advert rhythm; the skill pre-approves only its linter, not every `python3` command.
+
 ## [1.51.0] — 2026-12-29
 
 - Move the pin of `resilient-fetch` (`9045b60`, 1.0.2): a refused SOCKS5 login is now classified as
